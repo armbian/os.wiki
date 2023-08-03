@@ -1,1 +1,1 @@
-https://github.com/armbian/os/wiki/Enable-build-configuration
+[Enable build configuration](https://github.com/armbian/os/wiki/Enable-build-configuration)
