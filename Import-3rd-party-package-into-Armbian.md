@@ -1,5 +1,3 @@
-# Import 3rd party package into Armbian
-
 We don't want to include 3rd party and Personal Package Archives (PPAs) repository components within the official release. However, adding a more recent or different version may occur for security and feature purposes. 
 
 Automation at Pull Request will:
