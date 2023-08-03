@@ -1,1 +1,1 @@
-Welcome to the os wiki!
+* Import 3rd party package into Armbian
