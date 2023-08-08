@@ -1,6 +1,11 @@
 Armbian build system includes many build configurations, but we are producing only some possible build options for all images. Only the most popular ones get everything, while others get the bare minimum, some nothing. 
 
-To enable a board that exists in [build configurations](https://github.com/armbian/build/tree/main/config/boards), edit [yaml files here](/armbian/os/tree/main/userpatches) and send a pull request. The configuration file is self-explanatory.
+To enable a board that exists in [build configurations](https://github.com/armbian/build/tree/main/config/boards), edit [yaml files here](/armbian/os/tree/main/userpatches) and send a pull request. 
+
+[Adding new board commit example](https://github.com/armbian/os/commit/70f3be4f3d96e9a301be751d3ecf3a24394356f9) 
+
+
+The configuration file is self-explanatory.
 
 Example:
 
