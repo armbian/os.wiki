@@ -1,6 +1,6 @@
 Armbian build system includes many build configurations, but we are producing only some possible build options for all images. Only the most popular ones get everything, while others get the bare minimum, some nothing. 
 
-To enable a board that exists in [build configurations](https://github.com/armbian/build/tree/main/config/boards), edit [yaml files here](/armbian/os/tree/main/userpatches) and send a pull request. After PR is merged, CI executes nightly images rebuild. If board is already present at main Armbian download pages [https://www.armbian.com/download](https://www.armbian.com/download) then images will be available there after CI finishes. If not, locate your image here [https://github.com/armbian/os/releases](https://github.com/armbian/os/releases)
+To enable a board that exists in [build configurations](https://github.com/armbian/build/tree/main/config/boards), edit [yaml files here](/armbian/os/tree/main/userpatches) and send a pull request. After PR is merged, CI executes nightly images rebuild. If board is already present at main Armbian download pages [https://www.armbian.com/download](https://www.armbian.com/download) then images will be available there after CI finishes. If not, locate your image here [https://github.com/armbian/os/releases/latest](https://github.com/armbian/os/releases/latest)
 
 [Adding new board commit example](https://github.com/armbian/os/commit/70f3be4f3d96e9a301be751d3ecf3a24394356f9) 
 
